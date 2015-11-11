@@ -1,7 +1,7 @@
 ## Our PPA
 Currently we support packages for Debian-based Linux distributions only. Before you proceed with package installation you need to add our package archive (PPA):
 ```bash
-$ sudo apt-add-repository ppa:yandex-qatools/allure-framework
+$ sudo apt-add-repository ppa:meridor/perspective
 $ sudo apt-get update 
 ```
 

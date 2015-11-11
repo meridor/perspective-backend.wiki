@@ -3,9 +3,9 @@
 [[/img/home.png]]
 
 ## Getting started
-* [Architecture](Architecture)
 * [Installation](Installation)
-* [Perspective Shell](Perspective-Shell)
+* [Architecture](Architecture)
+* [Console client](Perspective-Shell)
 
 ## Development
 * [Core modules](Core-modules)

@@ -1,12 +1,11 @@
-**Perspective** is a set of components that dramatically simplifies working with [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) systems.
+**Perspective** is a highly-available scalable API and console client that dramatically simplify working with [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) systems.
 
 [[/img/home.png]]
 
 ## Getting started
-* Architectural overview
-* Installation
-* Using shell
+* [Architecture](Architecture)
+* [Installation](Installation)
+* [Perspective Shell](Perspective-Shell)
 
 ## Development
-* Architecture
-* Core modules
+* [Core modules](Core-modules)

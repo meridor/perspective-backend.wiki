@@ -34,7 +34,12 @@ The table below contains the full list of supported clouds:
 | Docker | perspective-openstack |
 
 ## Console client (shell)
-To install shell type:
+To install shell on Debian-based Linux type:
 ```bash
 $ sudo apt-get install perspective-shell
+```
+To install on Mac via [Homebrew](http://brew.sh/) type:
+```bash
+$ brew tap meridor/homebrew
+$ brew install perspective-shell
 ```

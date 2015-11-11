@@ -36,5 +36,5 @@ The table below contains the full list of supported clouds:
 ## Console client (shell)
 To install shell type:
 ```bash
-sudo apt-get install perspective-shell
+$ sudo apt-get install perspective-shell
 ```

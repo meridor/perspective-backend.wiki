@@ -1,4 +1,3 @@
-## Components
 Perspective consists of several applications (daemons):
 * **Storage** - an in-memory storage application. Stores various information such as: a list of cloud projects, instances, images; message queues used for interaction between workers and API.
 * **REST API** - standard web-application providing REST API. For read (GET) requests - reads data written by workers from the storage. For modification (POST, PUT, DELETE) - modifies data directly in the storage and adds tasks for workers to respective queues in the storage.

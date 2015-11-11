@@ -30,8 +30,8 @@ The table below contains the full list of supported clouds:
 
 | Cloud | Package name |
 | ------------- | ----------- |
-| Openstack | perspective-docker|
-| Docker | perspective-openstack |
+| Docker | perspective-docker|
+| Openstack | perspective-openstack |
 
 ## Console client (shell)
 To install shell on Debian-based Linux type:

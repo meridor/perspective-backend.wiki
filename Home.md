@@ -7,7 +7,7 @@
 * [Configure](Configure)
 * [Architecture](Architecture)
 * [Shell (console client)](Perspective-Shell)
-* [Frontent (HTML client)](https://github.com/meridor/perspective-frontend)
+* [Frontend (HTML client)](https://github.com/meridor/perspective-frontend)
 
 ## Development
 * [Core modules](Core-modules)

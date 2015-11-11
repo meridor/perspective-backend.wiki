@@ -6,7 +6,7 @@
 * [Install](Install)
 * [Configure](Configure)
 * [Architecture](Architecture)
-* [Console client](Perspective-Shell)
+* [Shell (console client)](Perspective-Shell)
 
 ## Development
 * [Core modules](Core-modules)

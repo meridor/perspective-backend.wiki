@@ -3,7 +3,8 @@
 [[/img/home.png]]
 
 ## Getting started
-* [Installation](Installation)
+* [Install](Install)
+* [Configure](Configure)
 * [Architecture](Architecture)
 * [Console client](Perspective-Shell)
 

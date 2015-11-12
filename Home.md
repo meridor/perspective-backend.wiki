@@ -5,9 +5,10 @@
 ## Getting started
 * [Install](Install)
 * [Configure](Configure)
-* [Architecture](Architecture)
-* [Shell (console client)](Perspective-Shell)
-* [Frontend (HTML client)](https://github.com/meridor/perspective-frontend)
+* [Perspective Architecture](Architecture)
+* Client applications
+  * [Shell (console client)](Perspective-Shell)
+  * [Frontend (HTML client)](https://github.com/meridor/perspective-frontend)
 
 ## Development
 * [Core modules](Core-modules)

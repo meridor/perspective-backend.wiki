@@ -1,14 +1,21 @@
-**Perspective** is a highly-available scalable API and console client that dramatically simplify working with [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) systems.
+**Perspective** is a highly-available scalable API and console client that dramatically simplify working with [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) systems. Perspective consists of two main parts: REST API and console client (shell).
 
 [[/img/home.png]]
 
 ## Getting started
+* [Quick Start Guide](Quick-Start-Guide)
+
+## REST API
+* [Architecture](Architecture)
 * [Install](Install)
 * [Configure](Configure)
-* [Perspective Architecture](Architecture)
-* Client applications
-  * [Shell (console client)](Perspective-Shell)
-  * [Frontend (HTML client)](https://github.com/meridor/perspective-frontend)
+
+## Shell
+* [Install](Install)
+* [Configure](Configure)
+* [Basic Commands](Basic-Commands)
+* [Filters and Settings](Filters-and-Settings)
+* [SQL syntax](SQL-syntax)
 
 ## Development
 * [Core modules](Core-modules)

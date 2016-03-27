@@ -12,6 +12,7 @@ $ sudo apt-get update
 $ sudo apt-get install perspective-storage perspective-openstack perspective-rest
 ```
 In this guide we install worker for [Openstack](http://www.openstack.org/) cloud but you may want to install another one - just use respective name instead of **perspective-openstack**.
+
 3) Install Perspective shell (client application):
 ```
 $ sudo apt-get install perspective-shell
@@ -21,6 +22,7 @@ $ sudo apt-get install perspective-shell
 4) Notice new folders that were created during package installation:
   * **/etc/perspective** - contains configuration files for installed services
   * **/var/log/perspective** - contains log files for installed services
+
 5) Normally the following services should be started during installation: **perspective-storage**, **perspective-openstack** and **perspective-rest**. If that's not the case then start them manually:
 ```
 $ service perspective-storage start
@@ -28,6 +30,7 @@ $ service perspective-rest start
 $ service perspective-openstack start
 ```
 Notice: **perspective-storage** service should be always started the first and stopped the last because REST and Openstack daemons require it to start properly.
+
 6) Specify one or multiple Openstack credentials in **/etc/perspective/openstack/clouds.xml** file:
 ```
 $ cat /etc/perspective/openstack/clouds.xml
@@ -57,4 +60,5 @@ Don't forget to restart **perspective-openstack** daemon after doing changes.
 ```
 $ perspective
 ```
+
 8) Perspective shell behavior conforms to the standard Unix shell behavior. E.g. you can type **Ctrl+D** to exit, **Ctrl+L** to clear the screen or **Tab** for auto-complete.

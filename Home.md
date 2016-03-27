@@ -7,12 +7,12 @@
 
 ## REST API
 * [Architecture](Architecture)
-* [Install](Install)
-* [Configure](Configure)
+* [Install](Installing-API)
+* [Configure](Configuring-API)
 
 ## Shell
-* [Install](Install)
-* [Configure](Configure)
+* [Install](Installing-Shell)
+* [Configure](Configuring-Shell)
 * [Basic Commands](Basic-Commands)
 * [Filters and Settings](Filters-and-Settings)
 * [SQL syntax](SQL-syntax)

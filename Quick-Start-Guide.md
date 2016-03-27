@@ -60,5 +60,6 @@ Don't forget to restart **perspective-openstack** daemon after doing changes.
 ```
 $ perspective
 ```
+During the first launch **~/.perspective** folder containing shell per-user configuration should appear.
 
 8) Perspective shell behavior conforms to the standard Unix shell behavior. E.g. you can type **Ctrl+D** to exit, **Ctrl+L** to clear the screen or **Tab** for auto-complete.

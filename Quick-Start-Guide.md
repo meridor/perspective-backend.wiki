@@ -25,9 +25,9 @@ $ sudo apt-get install perspective-shell
 
 5) Normally the following services should be started during installation: **perspective-storage**, **perspective-openstack** and **perspective-rest**. If that's not the case then start them manually:
 ```
-$ service perspective-storage start
-$ service perspective-rest start
-$ service perspective-openstack start
+$ sudo service perspective-storage start
+$ sudo service perspective-rest start
+$ sudo service perspective-openstack start
 ```
 Notice: **perspective-storage** service should be always started the first and stopped the last because REST and Openstack daemons require it to start properly.
 

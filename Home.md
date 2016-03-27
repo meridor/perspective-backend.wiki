@@ -14,6 +14,7 @@
 * [Install](Installing-Shell)
 * [Configure](Configuring-Shell)
 * [Basic Commands](Basic-Commands)
+* [Wizards](Wizards)
 * [Filters and Settings](Filters-and-Settings)
 * [SQL syntax](SQL-syntax)
 

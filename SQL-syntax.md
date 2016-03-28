@@ -28,6 +28,6 @@ SQL engine has the following built-in functions:
 
 | Name | Description | Example |
 | --- | --- | --- |
-| ABS | Number absolute value | select ABS(-1) |
+| ABS | Number absolute value | ABS(-1) |
 | TYPEOF | Returns whether argument has specified type | TYPEOF(3, 'integer') |
 | VERSION | Returns API version | select VERSION() |

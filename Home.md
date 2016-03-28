@@ -19,4 +19,4 @@
 * [SQL syntax](SQL-syntax)
 
 ## Development
-To be created...
+This section will soon describe source code modules, coding conventions and other development-related stuff.

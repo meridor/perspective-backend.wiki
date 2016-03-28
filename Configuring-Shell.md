@@ -11,6 +11,6 @@ Stores history of previously typed commands.
 ```
 // Perspective Shell log opened at 2016-03-28 11:15:27
 set api_url = http://api.example.com:8080/
-set instance_suffixes = .haze.yandex.net
+set instance_suffixes = .example.com
 reboot test.example.com --hard
 ```

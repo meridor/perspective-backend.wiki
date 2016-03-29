@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Quick Start Guide](Quick-Start-Guide)
+* [Glossary](Glossary)
 * REST API
   * [Architecture](Architecture)
   * [Install](Installing-API)

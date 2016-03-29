@@ -1,6 +1,6 @@
 Perspective Shell stores all its configuration files in ```~/.perspective``` directory. Configuration files include:
 ###~/.perspective/rc
-Main configuration file read during shell startup. Typically this file contains a set of shell commands (one by line) that you can run when the shell is running:
+Main configuration file being read during shell startup. Typically this file contains a set of shell commands (one by line) that you can type directly in the shell:
 ```
 set api_url = http://example.com/
 set instance_suffixes = .vm.example.com

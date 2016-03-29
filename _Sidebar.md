@@ -8,7 +8,7 @@
   * [Install](Installing-Shell)
   * [Configure](Configuring-Shell)
   * [Basic Commands](Basic-Commands)
-  * [Matching Expressions](Matching-Expressions)
+  * [Bulk Operations](Bulk-Operations)
   * [Wizards](Wizards)
   * [Filters and Settings](Filters-and-Settings)
   * [SQL syntax](SQL-syntax)

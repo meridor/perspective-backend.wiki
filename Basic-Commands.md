@@ -5,11 +5,52 @@ Shows a list of available projects. Can optionally filter projects by name.
 perspective> show projects
 perspective> show projects --name one,two,three
 ```
+### Show flavors
+Shows available flavors optionally filtering by name, project name or cloud.
+```
+perspective> show flavors
+perspective> show flavors --project test
+```
+### Show keypairs
+Shows available keypairs optionally filtering by name, project name or cloud.
+```
+perspective> show keypairs
+perspective> show flavors --name my-keypair
+```
+### Show networks
+Shows available networks optionally filtering by name, project name or cloud.
+```
+perspective> show networks
+perspective> show networks --name my-keypair
+```
+
+
 ## Instances Commands
+### Show instances
+Lists instances optionally filtering by name, state, flavor, image or project.
+```
+perspective> show instances
+perspective> show instances --state error
+perspective> show instances --name one,two --project test
+perspective> show instances --image my-img --flavor m1.test
+```
+### 
 
 ## Images Commands
 
 ## Misc Commands
+### Show settings
+Shows a list of available settings.
+```
+perspective> show settings
+perspective> show settings --all
+```
+### Show filters
+Shows a list of available filters.
+```
+perspective> show filters
+perspective> show filters --all
+```
 ### Set
 Sets value for [filter or setting](Filters-and-Settings). Value can optionally contain multiple comma separated strings.
 ```

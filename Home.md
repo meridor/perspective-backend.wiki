@@ -4,6 +4,7 @@
 
 ## Getting started
 * [Quick Start Guide](Quick-Start-Guide)
+* [Glossary](Glossary)
 
 ## REST API
 * [Architecture](Architecture)

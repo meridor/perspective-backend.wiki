@@ -5,3 +5,4 @@
 * **Flavor** - a named combination of instance parameters such as number of CPUs, RAM, hard disk size and so one (can be also called instance type or droplet size).
 * **Network** - a named set of IP addresses. An instance can obtain one or more addresses from this set.
 * **Keypair** - initially just an SSH keypair, but in general - any credential used to remotely access to instance.
+* **Console** - a tool to look at instance real screen (like real monitor attached to server video slot).

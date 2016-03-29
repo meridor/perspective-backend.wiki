@@ -1,0 +1,1 @@
+While working in cloud a frequent task is to do bulk operations.

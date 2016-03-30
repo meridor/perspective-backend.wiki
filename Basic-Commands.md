@@ -24,6 +24,16 @@ perspective> show networks
 perspective> show networks --name my-keypair
 ```
 ## Instances Commands
+### Add instances
+Adds one or more instances. Without arguments launches a step-by-step wizard:
+```
+perspective> add instances
+```
+This wizard will ask you some questions about instance name, flavor, network configuration or image and then generate respective arguments. You can also specify arguments manually:
+```
+perspective> add instances --project test-project --name my-vm-$number --flavor m1.small --image ^ubuntu-14.04$ --network ^my-network$ --range 1,3-5,7
+``` 
+This command will create 5 instances by replacing ```$number``` with 1, 3, 4, 5 and 7 respectively.
 ### Show instances
 Lists instances optionally filtering by name, state, flavor, image or project.
 ```
@@ -52,6 +62,16 @@ Completely deletes one or more instances.
 perspective> delete instances my-vm-[123]
 ```
 ## Images Commands
+### Add images
+Adds one or more images. Without arguments launches a step-by-step wizard similar to ```add instances``` command:
+```
+perspective> add images
+```
+You can also specify arguments manually:
+```
+perspective> add images --name $name-$date --instances test-.*
+```
+In this command ```$name``` placeholder will be replaced by instance name and ```$date``` by current date formatted using ```date_format``` setting.
 ### Show images
 Lists images optionally filtering by name, state or cloud.
 ```

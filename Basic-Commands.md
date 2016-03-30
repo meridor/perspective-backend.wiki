@@ -34,9 +34,22 @@ perspective> show instances --state error
 perspective> show instances --name one,two --project test
 perspective> show instances --image my-img --flavor m1.test
 ```
-### 
+### Show console
+Shows instance console if such information is available.
+```
+perspective> show console vm-one,vm-two,test.*
+```
+An example console is shown below:
+
+### Reboot
+Reboots or hard-reboots (resets) instance.
+```
+perspective> reboot test-instance,one-more-instance
+perspective> reboot my-vm --hard
+```
 
 ## Images Commands
+### Show images
 
 ## Misc Commands
 ### Show settings

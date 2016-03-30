@@ -30,4 +30,4 @@ SQL engine has the following built-in functions:
 | --- | --- | --- |
 | ABS | Number absolute value | ABS(-1) |
 | TYPEOF | Returns whether argument has specified type | TYPEOF(3, 'integer') |
-| VERSION | Returns API version | select VERSION() |
+| VERSION | Returns API version | VERSION() |

@@ -40,6 +40,7 @@ Shows instance console if such information is available.
 perspective> show console vm-one,vm-two,test.*
 ```
 An example console is shown below:
+[[/img/console.png]]
 
 ### Reboot
 Reboots or hard-reboots (resets) instance.

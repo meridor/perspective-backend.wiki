@@ -51,7 +51,16 @@ perspective> reboot my-vm --hard
 
 ## Images Commands
 ### Show images
-
+Lists images optionally filtering by name, state or cloud.
+```
+perspective> show images --name my-image,one-more-image
+perspective> show images --state saving
+```
+### Delete images
+Deletes one or more images.
+```
+perspective> delete images my-cool-image-.*,test-img-2
+```
 ## Misc Commands
 ### Show settings
 Shows a list of available settings.

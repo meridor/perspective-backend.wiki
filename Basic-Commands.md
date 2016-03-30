@@ -23,8 +23,6 @@ Shows available networks optionally filtering by name, project name or cloud.
 perspective> show networks
 perspective> show networks --name my-keypair
 ```
-
-
 ## Instances Commands
 ### Show instances
 Lists instances optionally filtering by name, state, flavor, image or project.
@@ -48,7 +46,11 @@ Reboots or hard-reboots (resets) instance.
 perspective> reboot test-instance,one-more-instance
 perspective> reboot my-vm --hard
 ```
-
+### Delete instances
+Completely deletes one or more instances.
+```
+perspective> delete instances my-vm-[123]
+```
 ## Images Commands
 ### Show images
 Lists images optionally filtering by name, state or cloud.

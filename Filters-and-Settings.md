@@ -26,6 +26,7 @@ A **filter** is also a key-value pair that defines which data should be shown. F
 | instance_states | Strings to match instance state against | launched,rebooting |
 | network_names | Strings to match network name against | TESTNETWORK |
 | projects | Strings to match project name against | project-1,project-2 |
+When one or more filters are enabled command line prompt changes to ```perspective*>``` (a star is added).
 
 ### Manipulating filters and settings
 Both filters and settings are modified with the same commands.

@@ -1,6 +1,6 @@
 Currently we support packages for Debian-based Linux distributions only. Before you proceed with package installation you need to add our package archive (PPA):
 ```bash
-$ sudo apt-add-repository ppa:meridor/perspective
+$ sudo add-apt-repository ppa:meridor/perspective
 $ sudo apt-get update 
 ```
 In order to make API work you need to install the following components:

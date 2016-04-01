@@ -4,7 +4,7 @@ This page contains step-by-step guide of installing Perspective environment. We 
 ## Installing packages
 1) Add Perspective PPA to make packages available on your system:
 ```
-$ sudo apt-add-repository ppa:meridor/perspective
+$ sudo add-apt-repository ppa:meridor/perspective
 $ sudo apt-get update
 ```
 2) Install server-side packages:

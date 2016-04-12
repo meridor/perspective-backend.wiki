@@ -2,12 +2,12 @@ Perspective Shell has built-in SQL support. Currently only SELECT queries work b
 ```
 perspective>select * from instances where name like '%test-vm%';
 ```
-To see a list of available tables type:
+To see a list of available tables type (**will be available soon**):
 ```
 perspective>select tables();
 ```
 
-To list available columns of a table type:
+To list available columns of a table type (**will be available soon**):
 ```
 perspective>select columns('table_name');
 ```

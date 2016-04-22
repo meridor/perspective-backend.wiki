@@ -5,7 +5,7 @@ This page contains step-by-step guide of installing Perspective environment. We 
 To quickly taste what Perspective is you can start one of [Docker](http://docker.com/) containers having all required stuff installed inside. Please refer to the following [link](https://github.com/meridor/perspective-docker) for more details. To install packages manually read next paragraphs of this page.
 
 ## Installing packages
-1) Add Perspective PPA to make packages available on your system:
+1) Add Perspective PPA to get packages available on your system:
 ```
 $ sudo add-apt-repository ppa:meridor/perspective
 $ sudo apt-get update

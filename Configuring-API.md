@@ -40,7 +40,9 @@ Worker properties configuration file is **/etc/perspective/&lt;cloud_name&gt;/wo
 | storage.group.password | Storage access password | perspective | my-password | 
 | storage.hosts | Comma separated list of storage cluster hosts | 127.0.0.1:5801 | one.com:5801,two.com:5801 | 
 | messaging.read.consumers | Number of parallel threads to process data retrieval tasks, e.g. synchronizing lists of instances, images, projects and so on | 8 | 10 | 
+| messaging.polling.delay | Message polling duration in milliseconds, mainly influences how fast worker will start to shut down | 1000 | 500 | 
 | messaging.write.consumers | Number of parallel threads to process data modification tasks, e.g. rebooting instances or deleting images | 2 | 1 | 
+| messaging.tolerable.queue.size | Maximum number of messages in the queue that are tolerable for this worker. When this number is reached worker starts to issue warnings about big queue size. | 1000 | 100 |
 | messaging.shutdown.timeout | Time in milliseconds to wait for consumed tasks to complete | 30000 | 10000 |
 | scheduler.pool.size | Size of the thread pool of periodic tasks scheduler (e.g. fetching lists of images or instances) | 10 | 5 |
 | fetch.delay.projects | Pause in milliseconds between subsequent projects data fetches | 30000 | 10000 |

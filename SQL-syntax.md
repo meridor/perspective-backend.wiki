@@ -2,6 +2,10 @@ Perspective Shell has built-in SQL support. Currently only SELECT queries work b
 ```
 perspective>select * from instances where name like '%test-vm%';
 ```
+You may also want to execute queries in batch mode:
+```
+$ perspective --query 'select * from flavors where vcpus > 2'
+```
 To see a list of available tables type (**will be available soon**):
 ```
 perspective>select tables();

@@ -6,12 +6,12 @@ You may also want to execute queries in batch mode:
 ```
 $ PERSPECTIVE_API_URL='http://api.example.com/' perspective --query 'select * from flavors where vcpus > 2'
 ```
-To see a list of available tables type (**will be available soon**):
+To see a list of available tables type (**since 1.3.1**):
 ```
 perspective>select tables();
 ```
 
-To list available columns of a table type (**will be available soon**):
+To list available columns of a table type (**since 1.3.1**):
 ```
 perspective>select columns('table_name');
 ```

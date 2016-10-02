@@ -29,3 +29,8 @@ Notice that images are also tagged for [Docker Hub](http://hub.docker.com/) depl
 ```
 $ mvn clean deploy -Pdocker
 ```
+To successfully authenticate to remote Docker registry you need to do one time:
+```
+$ docker login --username <your-username> --password <your-password>
+```
+This will save your credentials to a file which will be then read by Maven.

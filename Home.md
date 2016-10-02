@@ -20,4 +20,4 @@
 * [SQL syntax](SQL-syntax)
 
 ## Development
-This section will soon describe source code modules, coding conventions and other development-related stuff.
+* [Building](Building)

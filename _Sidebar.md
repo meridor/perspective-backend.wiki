@@ -12,3 +12,5 @@
   * [Bulk Operations](Bulk-Operations)
   * [Filters and Settings](Filters-and-Settings)
   * [SQL syntax](SQL-syntax)
+* Development
+  * [Building](Building)

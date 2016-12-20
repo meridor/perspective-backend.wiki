@@ -1,4 +1,4 @@
-Perspective Shell has built-in SQL support. Currently only SELECT queries work but this can change soon. To execute SQL query just type it and press Enter:
+Perspective Shell has built-in SQL support. Currently only SELECT and EXPLAIN queries work. To execute SQL query just type it and press Enter:
 ```
 perspective>select * from instances where name like '%test-vm%';
 ```
@@ -6,12 +6,12 @@ You may also want to execute queries in batch mode:
 ```
 $ PERSPECTIVE_API_URL='http://api.example.com/' perspective --query 'select * from flavors where vcpus > 2'
 ```
-To see a list of available tables type (**since 1.3.1**):
+To see a list of available tables type:
 ```
 perspective>select tables();
 ```
 
-To list available columns of a table type (**since 1.3.1**):
+To list available columns of a table type:
 ```
 perspective>select columns('table_name');
 ```
@@ -33,5 +33,13 @@ SQL engine has the following built-in functions:
 | Name | Description | Example |
 | --- | --- | --- |
 | ABS | Number absolute value | ABS(-1) |
+| COLUMNS | Returns table columns description | COLUMNS('instances') |
+| TABLES | Returns table list | TABLES() |
 | TYPEOF | Returns whether argument has specified type | TYPEOF(3, 'integer') |
 | VERSION | Returns API version | VERSION() |
+
+### EXPLAIN clause
+So far as SQL engine uses query planner to accelerate query processing you may want to know how the query is actually done. Use EXPLAIN statement to get a list of executed tasks:
+```
+perspective>explain select name from instances order by name;
+```

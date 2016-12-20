@@ -1,3 +1,14 @@
+## Placeholders
+A **placeholder** is a notation starting with dollar sign like ```$name``` or ```$date``` similar to how you declare variables in [PHP](http://php.net/) or [Bash](https://www.gnu.org/software/bash/). Placeholders are mostly used in bulk operations. For example you would like to create instance snapshots based on instance name:
+```
+my-instance1 -> my-instance1_image
+my-instance2 -> my-instance2_image
+```
+In that case you can do bulk operation like that:
+```
+perspective> add images --name $name_image --instances my-instance-[12]
+```
+This works because in ```$name_image``` expression ```$name``` will be replaced by real instance name for each processed instance. 
 ## Projects Commands
 ### Show projects
 Shows a list of available projects. Can optionally filter projects by name.
@@ -51,10 +62,63 @@ An example console is shown below:
 [[/img/console.png]]
 
 ### Reboot
-Reboots or hard-reboots (resets) instance.
+Reboots instance.
 ```
 perspective> reboot test-instance,one-more-instance
+```
+### Hard Reboot 
+Hard-reboots (resets) instance.
+```
+perspective> hard-reboot test-instance,one-more-instance
 perspective> reboot my-vm --hard
+```
+### Shutdown
+Shuts instance down. The same as doing ACPI shutdown. In some clouds tries normal shutdown and after timeout does power off.
+```
+perspective> shutdown test-instance,one-more-instance
+```
+### Start 
+Starts previously shutdown instance.
+```
+perspective> start test-instance,one-more-instance
+```
+### Pause 
+Pauses instance. Instance memory is still stored in hypervisor RAM.
+```
+perspective> pause test-instance,one-more-instance
+```
+### Suspend 
+Suspends (hibernates) instance. Instance memory is copied to disk.
+```
+perspective> suspend test-instance,one-more-instance
+```
+### Resume
+Activates previously suspended or paused instance.
+```
+perspective> resume test-instance,one-more-instance
+```
+### Rebuild
+Rebuilds instance, i.e. changes its image without recreating VM. Without arguments launches respective wizard:
+```
+perspective> rebuild
+```
+Manually typed command is like the following:
+```
+perspective> rebuild --project test-project --instances test-instance,one-more-instance --image new-image
+```
+### Resize
+Resize instance, i.e. modifies its flavor: number of VCPUS, memory and disk size. Without arguments launches respective wizard:
+```
+perspective> resize
+```
+Manually typed command is like the following:
+```
+perspective> resize --project test-project --instances test-instance,one-more-instance --flavor new-flavor
+```
+### Rename
+Change instance name. For some clouds this can lead to automatic hostname change. You may want to use ```$name``` or ```$date``` placeholders to consider current instance name or date in new name.
+```
+perspective> rename --instances test-instance,one-more-instance --name $name-new
 ```
 ### Delete instances
 Completely deletes one or more instances.
@@ -95,6 +159,11 @@ Shows a list of available filters.
 ```
 perspective> show filters
 perspective> show filters --all
+```
+### Show mail
+Shows a list of incoming letters.
+```
+perspective> show mail
 ```
 ### Set
 Sets value for [filter or setting](Filters-and-Settings). Value can optionally contain multiple comma separated strings.

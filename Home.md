@@ -11,6 +11,7 @@
 * [Install](Installing-API)
 * [Configure](Configuring-API)
 * [API Specification](API-Specification)
+* [Integration with Ansible](https://github.com/meridor/perspective-ansible/)
 
 ## Shell
 * [Install](Installing-Shell)

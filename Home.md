@@ -10,6 +10,7 @@
 * [Architecture](Architecture)
 * [Install](Installing-API)
 * [Configure](Configuring-API)
+* [API Specification](API-Specification)
 
 ## Shell
 * [Install](Installing-Shell)

@@ -1,8 +1,8 @@
 ## Placeholders
 A **placeholder** is a notation starting with dollar sign like ```$name``` or ```$date``` similar to how you declare variables in [PHP](http://php.net/) or [Bash](https://www.gnu.org/software/bash/). Placeholders are mostly used in bulk operations. For example you would like to create instance snapshots based on instance name:
 ```
-my-instance1 -> my-instance1_image
-my-instance2 -> my-instance2_image
+my-instance-1 -> my-instance1_image
+my-instance-2 -> my-instance2_image
 ```
 In that case you can do bulk operation like that:
 ```

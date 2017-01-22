@@ -28,16 +28,14 @@ perspective>select columns('table_name');
 You may want to take a look at the [SQL grammar file](https://github.com/meridor/perspective-backend/blob/master/perspective-sql/src/main/antlr4/org/meridor/perspective/sql/SQLParser.g4).
 
 ### Built-in functions
-SQL engine has the following built-in functions:
-
-| Name | Description | Example |
-| --- | --- | --- |
-| ABS | Number absolute value | ABS(-1) |
-| COLUMNS | Returns table columns description | COLUMNS('instances') |
-| TABLES | Returns table list | TABLES() |
-| TYPEOF | Returns whether argument has specified type | TYPEOF(3, 'integer') |
-| VERSION | Returns API version | VERSION() |
-
+SQL engine has a lot of built-in functions. To see full list type in shell:
+```
+perspective>select functions();
+```
+To view help for concrete function type:
+```
+perspective>selection functions('abs');
+```
 ### EXPLAIN clause
 So far as SQL engine uses query planner to accelerate query processing you may want to know how the query is actually done. Use EXPLAIN statement to get a list of executed tasks:
 ```

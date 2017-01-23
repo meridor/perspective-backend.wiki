@@ -13,6 +13,10 @@ To build the source and then create [Docker](http://docker.com/) containers just
 ```
 $ mvn clean install -Pdocker
 ```
+To build only containers and push them without deploying jars:
+```
+$ mvn clean package docker:push -Pdocker
+```
 You should have Docker installed on your build machine for this operation to complete successfully. When the build is finished your containers are accessible for usual Docker commands:
 ```
 $ docker images

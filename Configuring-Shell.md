@@ -1,4 +1,4 @@
-Perspective Shell stores all its configuration files in ```~/.perspective``` directory. Configuration files include:
+Perspective Shell stores all its configuration files in ```~/.perspective``` directory (or ```~/.config/perspective``` for pedantic Linux users). Configuration files include:
 ###~/.perspective/rc
 Main configuration file being read during shell startup. Typically this file contains a set of shell commands (one by line) that you can type directly in the shell:
 ```
